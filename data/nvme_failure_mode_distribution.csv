@@ -1,0 +1,7 @@
+mode,count
+Healthy,1680
+Thermal Failure,270
+Rapid Error Accumulation,270
+Power-Related Failure,268
+Wear-Out Failure,258
+Controller/Firmware Failure,254

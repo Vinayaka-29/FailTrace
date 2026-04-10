@@ -1,0 +1,23 @@
+flowchart TD
+    A[NVMe SMART CSV] --> B[Preprocessing and Feature Engineering]
+    A2[CMOS Telemetry CSV] --> B
+    A3[Telemetry Log Text] --> B
+
+    B --> C1[NVMe Failure Mode Model]
+    B --> C2[CMOS Risk Model]
+    B --> C3[Unified Hybrid Risk Model]
+
+    C1 --> D[Model Artifacts Registry]
+    C2 --> D
+    C3 --> D
+
+    D --> E[Streamlit Dashboard]
+    E --> F1[Health Indicators]
+    E --> F2[Failure Pattern Analysis]
+    E --> F3[Risk Prediction]
+    E --> F4[Preventive Recommendations]
+
+    F1 --> G[Maintenance Team Decisions]
+    F2 --> G
+    F3 --> G
+    F4 --> G

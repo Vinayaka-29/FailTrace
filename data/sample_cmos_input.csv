@@ -1,0 +1,251 @@
+Voltage,RTC_Drift_Seconds,Boot_Error_Count,CMOS_Warning_Flag,BIOS_Reset_Count,Power_Cycles,System_Age_Years,Temperature_C,Log_Message
+3.121,10.32,1,0,0,5451,0.53,47.3,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.77,102.15,0,1,4,12503,8.74,58.56,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.968,52.26,1,0,1,17527,4.24,27.95,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.723,76.93,2,1,2,15635,11.22,43.37,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.142,0.0,0,0,0,10384,1.62,25.47,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.855,43.18,2,0,1,6942,8.13,28.21,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.709,59.9,0,1,4,417,9.9,34.53,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.909,86.02,0,0,0,15781,8.42,33.88,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.633,81.9,3,1,3,15040,11.98,34.62,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.779,111.65,5,1,2,9573,9.32,32.9,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.908,142.4,1,1,3,18694,3.79,53.67,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.85,77.62,1,0,0,15901,3.9,52.81,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.853,39.99,2,0,0,16019,7.36,38.82,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.75,58.86,3,1,4,5915,7.7,34.7,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.087,38.03,0,0,0,13482,2.51,40.64,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.807,138.27,1,0,0,121,9.45,47.69,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.688,108.35,3,1,3,13101,10.8,49.97,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.84,86.45,2,0,4,7287,8.57,44.28,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.044,12.94,1,0,0,9050,1.33,48.63,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.697,86.67,1,1,4,20546,9.75,49.17,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.02,110.6,1,0,1,21059,4.74,37.04,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.107,42.51,0,0,0,12221,1.34,55.57,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.177,36.96,5,0,2,12449,0.64,46.25,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.955,71.11,0,0,0,9639,8.39,46.45,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.61,72.39,4,1,3,421,10.72,43.97,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.798,74.99,4,0,0,16664,9.72,50.26,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.752,96.43,1,1,2,10621,6.24,52.33,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.595,123.09,5,1,4,9130,10.71,43.76,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.638,75.95,4,1,1,3610,11.9,29.04,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.848,87.02,0,0,0,1659,4.48,43.63,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.104,0.0,0,0,0,4519,1.65,38.63,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.692,117.81,2,1,5,15818,10.99,27.96,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.898,65.31,2,0,0,18515,6.06,29.94,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.665,80.31,2,1,4,18537,11.8,57.41,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.719,92.27,3,1,1,8118,8.95,41.46,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.087,0.0,1,0,2,2141,0.92,43.73,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.68,165.32,2,1,2,2135,9.97,37.38,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.802,124.67,1,0,0,5372,7.67,50.3,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.766,110.74,2,1,4,2157,5.91,76.56,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.861,45.68,0,0,0,11666,8.17,34.9,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.695,168.52,1,1,8,9568,7.48,45.46,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.861,58.2,1,0,0,2748,6.34,45.55,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.958,37.22,1,0,0,18760,5.81,34.84,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.089,63.21,0,0,1,20809,1.44,36.0,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.25,0.0,0,0,0,18143,1.24,40.79,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.482,106.05,2,1,3,16713,10.82,48.11,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.865,28.69,2,0,1,7349,6.5,35.18,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.557,93.56,2,1,1,6373,9.76,45.47,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.783,60.19,2,0,0,4288,9.48,41.11,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.969,41.65,2,0,2,4392,8.0,58.91,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.703,118.31,4,1,5,752,7.45,38.92,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.773,87.01,1,1,4,2455,8.57,58.23,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.902,21.26,1,0,2,1714,4.9,53.5,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.493,108.42,4,1,3,3021,11.77,35.69,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.94,45.25,0,0,1,6764,6.35,29.92,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.659,89.2,2,1,4,13220,9.0,53.65,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.544,179.65,2,1,5,9080,11.97,48.66,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.165,29.4,4,0,1,15737,3.67,34.21,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.003,8.9,1,0,0,20205,5.27,63.27,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.909,53.4,0,0,1,226,5.38,38.47,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.169,0.0,0,0,0,13107,2.38,48.44,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.7,131.84,3,1,6,5498,7.45,34.03,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.004,87.71,1,0,0,332,5.27,32.73,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.6,121.33,5,1,1,13395,10.47,50.31,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.825,65.46,1,0,1,14823,5.24,60.25,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.158,22.41,0,0,0,14928,1.57,52.08,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.108,13.58,0,0,0,19768,4.74,48.58,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.043,50.43,1,0,1,12098,3.9,42.19,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.25,0.96,2,0,0,6336,1.91,27.27,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.762,76.77,2,1,7,20825,8.08,39.38,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.747,57.58,2,1,2,19389,4.22,51.73,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.829,141.08,0,1,2,9669,8.57,42.62,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.062,21.79,0,0,1,1150,2.18,44.84,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.614,94.76,3,1,6,10899,10.29,30.15,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.795,66.57,1,0,0,13455,9.05,42.36,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.008,70.44,2,0,1,2401,2.31,39.26,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.977,45.86,2,0,0,17379,2.17,45.41,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.717,78.93,2,1,4,6400,10.76,43.69,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.043,35.47,3,0,1,20506,2.64,53.02,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.873,67.12,1,0,1,13310,1.66,35.48,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.927,64.22,1,0,0,1359,4.5,58.24,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.557,143.77,1,1,6,10329,11.8,33.92,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.576,169.87,5,1,1,20667,10.91,54.49,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.883,26.04,1,0,0,5169,1.0,37.67,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.111,24.91,2,0,0,13257,0.55,33.67,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.887,35.71,0,0,0,8892,3.79,46.11,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.086,24.22,1,0,2,5972,0.42,29.42,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.031,64.25,0,0,0,2450,3.88,46.34,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.709,167.98,4,1,5,13191,10.86,52.04,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.956,73.9,1,0,2,3696,4.14,50.61,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.674,102.95,4,1,2,17253,10.1,33.72,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.54,122.18,5,1,0,669,9.78,45.88,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.873,44.07,2,0,1,7263,7.11,46.13,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.039,43.52,0,0,1,21302,0.91,38.03,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.87,55.16,2,0,0,13067,3.69,50.31,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.907,44.64,2,0,0,8243,6.1,46.88,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.164,22.0,0,0,1,11162,1.1,60.8,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.729,81.87,1,1,1,7966,8.54,36.32,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.144,28.2,1,0,0,8733,2.33,45.42,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.921,91.51,2,0,1,8539,6.91,49.59,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.932,40.88,0,0,1,4756,6.54,37.88,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.609,98.8,5,1,4,10764,10.96,48.14,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.553,111.26,8,1,6,18474,11.9,44.7,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.062,93.08,2,0,1,18770,1.02,56.5,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.008,51.23,0,0,0,4240,4.45,41.13,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.008,29.65,4,0,2,16389,5.86,46.53,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.09,18.76,0,0,0,11862,2.34,51.58,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.107,0.0,1,0,2,4792,2.56,36.03,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.906,38.04,1,0,1,3639,6.83,39.95,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.795,74.21,2,0,0,10428,6.88,39.13,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.727,62.12,4,1,3,16537,7.02,53.4,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.85,64.69,1,0,0,7311,9.31,44.02,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.086,30.66,3,0,0,10056,1.54,41.18,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.783,139.65,2,0,0,8676,9.47,41.1,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.068,20.0,0,0,0,18108,1.61,42.51,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.703,95.01,3,1,0,19566,6.83,42.88,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.782,104.43,4,0,2,5213,7.17,43.49,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.12,0.0,1,0,3,2288,4.77,56.65,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.626,131.88,3,1,5,20602,10.46,40.19,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.846,118.39,1,0,1,5024,9.68,45.8,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.25,17.45,2,0,0,18776,0.51,45.86,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.714,67.4,2,1,5,15581,11.21,44.31,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.942,74.1,0,0,0,17734,2.54,43.02,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.118,3.42,1,0,0,3615,1.2,44.51,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.894,111.74,3,0,0,10330,7.77,53.05,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.12,3.22,2,0,1,21791,1.52,40.05,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.613,118.87,3,1,5,13456,9.14,41.38,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.896,89.93,4,0,0,6955,3.69,43.33,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.982,74.82,4,0,3,5109,5.07,32.72,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.714,133.69,1,1,1,3848,10.69,38.03,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.045,41.71,0,0,0,7909,2.02,54.82,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.815,74.71,4,0,0,8483,4.47,33.74,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.764,74.29,0,1,8,12714,5.64,37.82,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.039,26.93,1,0,2,9944,5.13,47.78,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.122,30.5,1,0,3,209,0.51,52.58,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.192,25.61,2,0,0,19725,4.16,45.11,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.023,21.66,0,0,0,11801,4.01,37.02,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.866,35.67,1,0,0,18820,6.08,36.93,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.746,82.67,3,1,1,9600,9.16,45.67,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.576,134.42,3,1,7,16678,11.44,34.29,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.822,37.92,2,0,2,20118,7.65,32.9,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.746,51.06,2,1,4,10933,7.2,46.91,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.935,40.36,3,0,1,21538,1.59,39.53,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.926,58.0,2,0,1,1561,4.19,27.35,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.809,67.77,2,0,0,12379,8.8,47.18,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.985,44.54,2,0,2,1699,2.97,50.77,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.859,36.21,1,0,3,10536,1.86,49.78,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.979,27.32,0,0,1,5222,3.84,59.45,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.841,130.91,4,0,1,6579,6.62,51.06,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.699,103.89,3,1,4,11452,9.22,27.74,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.892,33.12,0,0,0,8561,7.45,54.55,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.874,73.76,4,0,0,3976,2.53,44.59,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.92,91.07,1,0,3,5612,8.08,55.56,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.636,110.66,4,1,0,11421,10.24,23.8,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.99,60.04,1,0,0,6215,5.47,23.79,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.155,0.0,0,0,1,4452,0.58,47.99,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.593,89.01,4,1,0,14674,9.53,33.76,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.092,41.8,1,0,0,17597,3.16,29.5,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.854,63.43,1,0,0,7686,5.07,30.04,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.733,101.49,2,1,5,21262,7.16,45.37,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.885,41.02,1,0,0,8506,6.96,64.23,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.772,85.14,3,1,6,20801,8.38,40.8,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.83,48.23,0,0,0,16655,10.33,33.49,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.956,57.28,2,0,0,17853,2.56,46.11,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.89,47.56,1,0,1,12360,6.31,50.28,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.669,108.89,1,1,8,13736,8.64,49.6,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.083,0.0,4,0,1,10036,0.84,50.7,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.772,84.17,2,1,4,12837,7.96,35.69,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.993,62.77,5,0,1,11136,4.47,51.42,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.603,106.45,1,1,7,11643,10.81,41.95,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.085,60.6,3,0,0,16665,4.95,32.45,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.73,68.49,2,1,6,18102,7.92,47.09,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.967,42.25,2,0,0,1928,6.14,42.67,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.941,39.46,3,0,0,10150,5.56,47.47,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.106,85.59,0,0,0,16048,1.57,32.62,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.061,43.45,1,0,3,4503,1.46,43.37,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.04,14.13,0,0,1,21863,2.74,46.09,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.921,32.42,3,0,0,7851,3.19,55.15,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.163,8.36,3,0,1,11559,1.94,43.5,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.061,36.27,2,0,0,4314,0.97,36.46,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.913,58.38,2,0,0,17474,5.3,46.72,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.832,98.59,0,0,1,19299,5.41,45.4,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.137,6.89,3,0,0,1437,0.44,41.39,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.91,35.69,1,0,0,16072,5.53,46.51,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.919,70.5,3,0,1,7889,4.59,44.17,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.995,124.14,2,0,0,14986,4.76,31.7,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.933,50.82,0,0,1,5811,6.83,53.43,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.582,119.79,2,1,4,5449,11.85,38.02,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.711,87.21,1,1,1,2134,9.07,42.32,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.139,5.35,0,0,0,514,1.02,62.79,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.89,110.9,0,0,1,2771,6.11,36.45,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.013,32.51,2,0,0,21251,1.38,47.64,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.839,49.06,2,0,0,3813,7.5,44.42,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.74,65.59,3,1,9,312,9.4,34.74,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.966,43.21,1,0,0,21631,2.46,45.6,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.889,54.92,2,0,0,4339,4.22,23.01,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.948,38.55,3,0,1,15241,3.37,44.58,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.955,35.74,2,0,0,5650,5.77,36.77,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.879,147.5,1,1,6,9380,8.69,49.6,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.22,0.0,0,0,0,13939,0.41,59.27,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.087,0.32,2,0,0,21825,1.05,59.92,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.034,0.0,0,0,0,1462,1.27,55.8,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.793,81.97,2,0,2,12929,9.28,41.51,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.758,81.46,5,1,8,3946,4.59,35.13,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.949,58.48,3,0,3,13965,6.37,38.01,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.52,217.38,2,1,5,6172,9.71,41.49,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.914,33.35,2,0,0,1242,7.88,44.27,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.542,113.86,3,1,2,21048,11.3,43.24,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.751,55.84,3,1,0,7462,8.65,42.07,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.934,73.82,3,0,2,6867,7.14,42.59,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.736,54.08,2,1,3,15914,9.98,43.42,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.655,112.23,4,1,4,10805,11.43,27.52,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.114,43.01,2,0,1,14915,1.85,40.52,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.072,64.79,1,0,1,6992,1.39,49.4,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.725,88.7,5,1,1,5033,10.5,35.72,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.937,63.52,1,0,1,17652,1.13,44.54,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.001,18.23,3,0,0,17255,2.06,34.64,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.975,72.73,2,0,3,5219,4.05,46.15,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.794,63.96,1,0,2,10780,7.84,48.34,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.048,14.84,1,0,1,4387,1.58,49.76,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.584,115.68,3,1,4,17378,10.31,55.19,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.792,110.79,5,0,1,6305,6.05,37.18,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.727,69.84,3,1,2,15768,9.66,41.01,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.657,101.41,2,1,2,6603,11.3,43.36,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.936,28.02,0,0,0,11044,8.03,41.63,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.545,153.07,5,1,5,12344,8.53,43.87,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.839,43.55,3,0,0,21183,6.81,43.69,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.646,90.66,4,1,5,19757,11.47,43.08,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.889,33.76,2,0,1,11271,4.13,40.72,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.587,129.27,3,1,5,9566,9.77,43.63,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.945,69.67,1,0,0,9462,2.43,36.14,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.94,153.18,1,1,2,17590,4.98,38.21,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.911,65.15,0,0,1,15173,3.44,30.31,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.862,30.17,0,0,0,19130,6.56,53.58,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.785,133.77,3,0,0,1074,8.32,56.01,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.636,127.27,3,1,6,20902,10.13,33.84,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.86,68.22,1,0,0,4308,7.65,52.57,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.908,89.0,2,0,0,10268,6.23,28.67,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.768,94.88,3,1,6,16567,11.3,51.62,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.783,115.42,1,0,0,2023,9.54,40.38,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.956,15.17,1,0,1,2797,6.66,21.37,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.053,31.31,1,0,0,6934,6.85,39.86,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.696,105.1,3,1,3,10672,10.93,48.46,CMOS warning with RTC drift and repeated BIOS reset events detected.
+3.035,7.4,2,0,1,12754,1.2,56.13,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+3.015,24.64,2,0,2,20825,7.08,45.68,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.996,60.13,1,0,0,498,4.73,36.2,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.96,76.61,0,0,0,18960,3.38,57.84,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.88,72.78,0,0,0,14408,3.82,43.78,"RTC stable, BIOS settings retained, and no low-voltage warning observed."
+2.485,117.88,7,1,2,17453,11.62,48.52,CMOS warning with RTC drift and repeated BIOS reset events detected.
+2.958,86.49,0,0,0,1357,6.7,47.63,"RTC stable, BIOS settings retained, and no low-voltage warning observed."

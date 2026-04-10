@@ -1,0 +1,251 @@
+Power_On_Hours,Total_Bytes_Written,Total_Bytes_Read,Temperature_C,Percent_Life_Used,Media_Errors,CRC_Errors,Unsafe_Shutdowns,Vendor,Model,Firmware_Version,Log_Message
+6429,10750323309447849,10011568689308969,50.96,9.79,2,1,2,Samsung,SN840,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+54222,15369470226180987,13598388293693466,41.76,82.82,1,2,2,Kioxia,PM9A3,2.1D,Wear pattern increased; NAND endurance threshold approaching alert zone.
+45889,5935855320023624,10129782124872330,49.67,68.77,3,2,3,Samsung,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+30833,6802458116691071,2875934342053400,22.28,43.76,3,3,1,Samsung,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+30424,12994343133070573,8745634893026880,39.46,40.68,2,2,5,Kioxia,SN840,1.1B,Repeated unsafe shutdown signatures and power rail instability detected.
+60130,8093185511254374,9057601981463936,70.57,92.55,3,2,0,Western Digital,7400 Pro,1.1B,"Thermal throttling observed, controller temp remained above policy target."
+6199,11785696343665498,4131374862049794,62.96,18.15,5,5,2,Intel,SN840,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+48876,7356432012328567,16639243904132036,68.83,78.5,6,2,0,Samsung,7400 Pro,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+14262,3449491278719582,7072172161774205,69.65,10.89,3,2,1,Intel,PM9A3,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+6773,11923771076810612,12958542417928421,61.08,20.12,2,0,1,Western Digital,PM9A3,1.0A,Rapid accumulation of media and CRC errors detected in short interval.
+36948,2100220396616989,11347032520730970,47.57,49.92,1,2,0,Samsung,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+68298,3178941449173867,19303640888602121,40.55,91.53,0,3,0,Kioxia,7400 Pro,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+51555,10029946074581770,2686084471118716,66.76,72.3,2,1,1,Micron,SN840,1.0A,Repeated unsafe shutdown signatures and power rail instability detected.
+53327,11956822263472733,2515557655559617,53.77,82.83,2,1,2,Samsung,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+50279,14315216814111305,6608432081368101,82.93,76.15,1,1,1,Micron,SN840,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+55067,4362838785659436,9487866868832121,48.62,76.62,1,3,0,Intel,7400 Pro,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+36023,1773366689091668,6569332388049567,76.67,58.16,1,1,3,Kioxia,P5510,1.0A,"Thermal throttling observed, controller temp remained above policy target."
+9142,15296834459043021,16790589438530573,51.12,14.18,1,1,1,Kioxia,CD6,2.1D,Wear pattern increased; NAND endurance threshold approaching alert zone.
+58814,2472460562178235,5397358016718375,69.03,79.44,2,4,4,Intel,PM9A3,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+31636,3164276382109723,1866874791503839,73.36,39.53,2,2,2,Micron,P5510,2.1D,"Thermal throttling observed, controller temp remained above policy target."
+35124,4662688598028334,9104768217831478,40.72,53.46,1,1,3,Micron,PM9A3,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+26081,8471202881712547,17014797580470373,47.18,36.6,1,0,1,Samsung,SN840,1.1B,Rapid accumulation of media and CRC errors detected in short interval.
+12941,14125443405413180,18712661635021136,40.6,7.48,2,1,2,Intel,SN840,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+64888,12169215271632412,16134119974296990,38.24,99.47,3,5,0,Micron,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+54753,11331104546374477,12274391153637371,61.0,74.38,2,4,1,Intel,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+45141,2804538724560347,15932769055078389,50.64,77.22,2,2,2,Kioxia,SN840,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+28288,5724206739152536,14991206997614344,53.63,29.19,3,2,4,Western Digital,SN840,1.1B,Repeated unsafe shutdown signatures and power rail instability detected.
+57628,7655522007534674,5157597181626349,59.67,80.88,4,2,1,Samsung,7400 Pro,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+38270,2360520403862403,12117594110685856,30.71,49.07,4,3,1,Intel,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+31150,4376328374622506,16953864099380229,68.44,36.7,5,2,1,Samsung,7400 Pro,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+31642,4934714596837603,6978020319929291,48.81,41.31,4,2,1,Western Digital,SN840,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+16061,2038164620867971,14388101281479057,59.39,37.11,3,4,4,Western Digital,7400 Pro,2.1D,Repeated unsafe shutdown signatures and power rail instability detected.
+6631,8804734591148306,10593606444558530,60.45,10.62,4,2,3,Micron,PM9A3,2.1D,Rapid accumulation of media and CRC errors detected in short interval.
+38910,11281041087994038,11070488403088550,69.45,49.25,4,3,2,Micron,P5510,1.1B,"Thermal throttling observed, controller temp remained above policy target."
+62174,1120766240366827,1983030721131951,51.74,74.19,3,2,3,Kioxia,SN840,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+4654,7699007382006871,14657445202387745,27.52,1.0,4,3,1,Samsung,PM9A3,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+60108,12515814701894185,19045383403728733,53.69,81.58,3,3,3,Samsung,7400 Pro,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+57968,11968346082981246,3113205473992930,55.41,77.74,4,3,2,Kioxia,7400 Pro,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+19517,13041539393307629,8055592357437455,40.59,26.09,2,1,2,Micron,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+44290,7172953649463372,1072586671588690,54.77,45.09,3,0,3,Samsung,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+11732,13129272208072493,653842227708652,48.67,16.03,3,3,1,Intel,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+53114,3853567633285884,21772507609785020,36.89,84.1,2,1,0,Intel,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+49096,5774247361557411,10857386239723849,61.06,83.12,3,0,2,Micron,PM9A3,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+24945,2823336511531985,7822707371938150,46.24,20.48,1,1,2,Intel,7400 Pro,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+4940,7480817661778292,6048745931597168,48.12,1.0,1,0,1,Samsung,CD6,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+67954,6274176238602261,21560318163499212,47.45,90.24,3,1,3,Kioxia,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+31308,3856352008396167,5551012779905999,67.83,45.89,2,2,5,Kioxia,P5510,1.0A,Repeated unsafe shutdown signatures and power rail instability detected.
+62539,12028987786274044,15966133289438878,52.51,79.58,0,3,4,Samsung,P5510,2.0C,Repeated unsafe shutdown signatures and power rail instability detected.
+47518,5022920660242123,6244110591538932,53.95,81.34,3,2,3,Micron,PM9A3,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+54531,4366323673673079,1552628138841509,47.71,78.25,5,0,0,Kioxia,7400 Pro,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+53240,2095983512946220,15032718966165674,58.55,75.07,5,1,1,Micron,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+13785,7022269585427576,37875386161769,69.19,32.43,1,0,1,Intel,7400 Pro,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+25600,4848828132139159,14867115757309408,60.77,36.44,3,3,3,Intel,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+32777,5909626915772816,5509784424578129,61.24,50.03,0,0,2,Kioxia,7400 Pro,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+34945,3777484207403602,16414800897108884,60.27,43.92,1,3,2,Samsung,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+3257,12210961526138768,16934964181379586,36.44,1.0,5,0,2,Kioxia,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+38350,14880193550980768,15930911039508200,42.49,49.9,2,2,2,Kioxia,CD6,2.0C,Wear pattern increased; NAND endurance threshold approaching alert zone.
+10969,7967913780916625,540586745404494,50.54,33.17,4,1,1,Samsung,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+52087,10288688776606639,15482798158923618,44.29,79.47,3,4,2,Micron,SN840,2.1D,Rapid accumulation of media and CRC errors detected in short interval.
+47876,13875022081154084,21783223217998679,40.23,70.59,2,4,0,Kioxia,SN840,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+64592,15981276538063870,5339272856826652,30.53,84.46,1,4,1,Western Digital,CD6,2.1D,Wear pattern increased; NAND endurance threshold approaching alert zone.
+52184,9817036722707855,6034700111812998,36.84,81.84,4,2,1,Samsung,P5510,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+25791,14236691905704821,17897957037672709,49.92,25.98,3,1,2,Western Digital,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+67732,14537914728397162,3530408917623660,52.17,84.22,1,3,3,Kioxia,PM9A3,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+28877,12663640901946342,14533519693749125,43.48,36.78,2,1,2,Kioxia,7400 Pro,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+22942,7375980394387617,16611070252257725,53.95,48.41,5,0,2,Kioxia,P5510,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+63406,1300301698781542,819460238702221,47.79,100.0,1,2,2,Kioxia,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+26058,254857275931262,12183658549646446,66.09,33.62,2,1,4,Samsung,CD6,2.0C,Repeated unsafe shutdown signatures and power rail instability detected.
+5528,7636255731260229,12670147933272353,51.06,2.5,2,1,1,Western Digital,SN840,1.1B,Controller recovery and firmware exception entries found in SMART logs.
+32974,7910043907486815,6677136856824690,61.36,33.98,5,0,2,Kioxia,PM9A3,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+55738,6518983481031831,19279830037406585,55.44,80.25,4,3,0,Western Digital,CD6,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+13425,9091541285959250,3582168325158242,36.18,20.47,2,5,2,Intel,SN840,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+32513,8835498927464225,8013555219709921,51.91,52.76,2,1,1,Intel,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+9268,13386135430441023,18671013779866952,38.17,20.53,3,6,3,Kioxia,P5510,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+48116,1740296337989675,4195759359818624,51.7,67.16,0,1,0,Intel,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+33404,3604392302356517,18070588250936195,44.06,52.17,3,0,4,Kioxia,CD6,2.0C,Repeated unsafe shutdown signatures and power rail instability detected.
+23247,12688493653396168,1741363763740290,57.58,27.6,2,1,3,Intel,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+16038,13565694201844027,10764061020045402,36.89,27.21,3,3,3,Western Digital,CD6,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+39602,15917197769506644,1659123912480585,53.18,52.52,0,3,1,Intel,CD6,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+46953,13966846438160573,14914523064183192,59.87,70.75,4,4,0,Micron,7400 Pro,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+65833,14238604315143152,17393651556245094,63.89,97.08,4,2,2,Western Digital,PM9A3,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+30713,5030938386193219,18697188344333169,43.83,44.43,4,1,3,Samsung,P5510,2.1D,Rapid accumulation of media and CRC errors detected in short interval.
+11416,6427782820882004,21587806991866266,53.21,22.66,4,2,2,Intel,SN840,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+58320,4290825506919176,14785001859146311,55.21,70.75,4,1,0,Western Digital,P5510,1.1B,Rapid accumulation of media and CRC errors detected in short interval.
+44157,9701577772287065,16919823980652767,71.57,54.56,2,1,2,Intel,CD6,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+49078,15021008056604200,11127670606512605,35.22,67.95,2,2,1,Micron,PM9A3,1.1B,Wear pattern increased; NAND endurance threshold approaching alert zone.
+6986,5515564902412860,20080386352182415,42.07,1.0,8,2,1,Western Digital,P5510,1.0A,Rapid accumulation of media and CRC errors detected in short interval.
+22003,8912914506539442,14163396891623779,86.65,28.18,2,1,2,Samsung,7400 Pro,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+53795,4742201487994854,19438363834717052,49.72,73.85,3,4,1,Western Digital,SN840,1.0A,Rapid accumulation of media and CRC errors detected in short interval.
+58291,2718459980415776,5181473470271352,30.31,93.75,4,2,1,Kioxia,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+30578,3124578106038853,10929237700235980,46.01,44.82,3,5,1,Micron,PM9A3,1.1B,Controller recovery and firmware exception entries found in SMART logs.
+56372,929009621921003,16056556625561560,20.0,88.77,1,4,2,Kioxia,SN840,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+58950,15188797781102101,4461473156869908,55.89,86.63,6,1,1,Western Digital,CD6,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+27245,6447267976905058,4651052772176998,62.72,34.64,4,4,1,Kioxia,P5510,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+62886,13346266030249726,21516984203443213,42.06,90.91,4,1,6,Kioxia,PM9A3,1.0A,Repeated unsafe shutdown signatures and power rail instability detected.
+20325,10901908904089679,9562558715497060,47.35,34.87,2,3,1,Intel,SN840,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+16921,3072354740254544,4001576333417130,64.08,33.72,1,3,4,Kioxia,SN840,2.1D,Repeated unsafe shutdown signatures and power rail instability detected.
+47838,2809045020772248,7293542475829170,32.0,67.28,2,2,3,Kioxia,PM9A3,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+44645,12992187247765696,8743480509553831,37.14,50.6,3,2,1,Kioxia,SN840,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+9954,4236857946491359,13708629493829926,50.26,1.0,0,2,1,Intel,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+58325,14612736368864208,20306476469732459,43.97,80.71,10,1,3,Samsung,SN840,1.1B,Controller recovery and firmware exception entries found in SMART logs.
+14153,2242606364222472,21705008490134160,49.47,1.52,2,3,2,Intel,CD6,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+56381,10843982414042604,14338069298526654,37.83,94.91,4,0,4,Kioxia,CD6,1.1B,Repeated unsafe shutdown signatures and power rail instability detected.
+713,13031953068742881,15398892092828349,55.57,5.79,3,1,2,Samsung,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+55819,3765631701873489,7081598074985567,51.21,74.66,4,2,4,Western Digital,7400 Pro,2.1D,Repeated unsafe shutdown signatures and power rail instability detected.
+55127,4420765400578144,18857774782681583,59.59,69.88,4,0,3,Kioxia,P5510,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+54669,15432373140454949,4793127778176489,55.4,86.32,5,2,0,Kioxia,SN840,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+46606,4235032490327841,2342161523542666,55.48,57.67,5,1,2,Samsung,SN840,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+33115,6880452884300965,21411685270168123,35.64,39.16,4,2,1,Western Digital,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+49420,6921384460691374,19011322612698068,58.91,64.47,0,2,0,Western Digital,CD6,2.0C,Controller recovery and firmware exception entries found in SMART logs.
+19543,4050049929375077,6681585669569858,49.03,28.83,2,2,2,Samsung,PM9A3,2.0C,Repeated unsafe shutdown signatures and power rail instability detected.
+54694,12413105800820573,14854405418950321,51.0,83.1,1,2,0,Kioxia,PM9A3,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+38984,12350045792980025,10275469826375564,65.58,65.23,2,0,2,Samsung,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+32232,6054331591552124,7110174278788070,44.37,54.41,6,1,3,Intel,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+35491,13362342405709578,6310459088304966,69.21,50.71,4,2,1,Samsung,7400 Pro,2.1D,"Thermal throttling observed, controller temp remained above policy target."
+39898,3410772800515240,2994331739969503,70.33,65.16,2,0,2,Kioxia,CD6,1.1B,"Thermal throttling observed, controller temp remained above policy target."
+2800,70883799131523,12085899173903912,62.03,1.0,2,4,0,Micron,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+9957,9139535458167746,9826233989204938,41.23,1.0,3,0,0,Western Digital,PM9A3,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+17334,15905256203693151,11269076873758175,26.76,19.39,0,0,0,Western Digital,CD6,2.1D,Wear pattern increased; NAND endurance threshold approaching alert zone.
+8194,620231668610500,4739426970211940,65.95,5.26,1,1,1,Micron,7400 Pro,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+30885,3329553183187952,20649557535669904,54.34,39.07,2,0,1,Kioxia,CD6,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+46854,8303596450508373,14049729136879253,44.06,59.26,2,5,3,Micron,CD6,2.0C,Controller recovery and firmware exception entries found in SMART logs.
+45879,12959431901645040,19791415261118644,67.08,61.85,2,2,1,Kioxia,SN840,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+33082,1426493997190702,2405747110388555,42.66,52.22,2,0,1,Micron,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+59884,6324963990834792,13703475546904135,47.91,99.27,4,2,3,Western Digital,CD6,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+39653,11953718658476922,18688461086534257,59.3,42.84,2,2,0,Micron,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+5727,5945948248084973,7281595314358638,39.64,1.0,4,1,0,Micron,PM9A3,1.1B,Rapid accumulation of media and CRC errors detected in short interval.
+53596,3023005054769273,4294759434653428,51.69,70.23,1,1,1,Micron,SN840,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+40307,3129542246690605,5831938685112023,66.07,63.71,1,0,2,Kioxia,P5510,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+44503,6561960493066078,6005996121042079,55.53,61.94,3,2,1,Western Digital,CD6,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+39663,7671714362744647,9839482830387926,67.97,50.87,4,2,1,Micron,SN840,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+38839,13789307056220592,7172547333939736,66.6,61.22,6,1,1,Micron,PM9A3,1.0A,Rapid accumulation of media and CRC errors detected in short interval.
+6521,10276754192250761,5969487051430395,53.09,16.97,4,1,2,Intel,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+39232,11047050468338993,14267973540316225,24.96,55.9,2,1,1,Western Digital,7400 Pro,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+55684,15727828770231440,1168606112038115,39.73,73.02,5,0,4,Kioxia,SN840,2.1D,Wear pattern increased; NAND endurance threshold approaching alert zone.
+21415,6590671357934978,7489322391517780,62.16,32.76,3,2,1,Samsung,CD6,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+42278,6454863743179555,15175163746758567,34.4,58.53,1,0,3,Intel,SN840,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+2351,14773704789677544,3870342784683569,49.08,1.43,6,4,4,Samsung,PM9A3,1.1B,Wear pattern increased; NAND endurance threshold approaching alert zone.
+24455,3935517640906929,4861971112959648,57.06,30.84,3,0,3,Western Digital,CD6,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+30682,11677584310353261,4416264425833360,70.63,51.23,4,2,2,Western Digital,PM9A3,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+68795,12073661065213719,22372495877447,46.1,100.0,3,1,1,Samsung,CD6,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+15178,1566412383132199,10423943004790938,45.28,29.97,2,2,2,Samsung,P5510,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+19503,7492766028285958,859015449575879,52.37,38.55,2,2,1,Intel,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+28715,3210598416202222,6006129979424253,57.21,44.69,3,5,1,Intel,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+69488,2967633614294166,21885685734174192,51.15,95.22,2,5,3,Western Digital,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+59767,7422322111185094,20204879858163815,65.59,93.7,3,1,1,Samsung,PM9A3,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+2621,4632296460714023,4733237627823040,43.41,7.47,5,2,0,Samsung,P5510,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+16528,12737375041118684,6821433497242694,54.44,44.44,5,1,1,Kioxia,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+57552,14521863052464938,10202573400743596,58.34,84.7,2,2,2,Samsung,P5510,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+4269,12843924243403275,18577409199410039,48.2,11.68,2,0,1,Western Digital,PM9A3,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+59925,4257961900201402,17658605418765219,63.08,87.93,3,4,2,Intel,7400 Pro,1.1B,Controller recovery and firmware exception entries found in SMART logs.
+19840,4387602030230358,2779059121585076,54.79,27.55,2,0,1,Intel,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+64252,4077144145179244,2739625765967051,62.47,89.72,3,0,1,Intel,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+20692,2162339460707664,9169276121161196,55.33,31.91,4,1,1,Micron,PM9A3,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+30515,15100886292923172,19142358380723759,57.52,47.76,1,4,0,Micron,CD6,1.1B,Wear pattern increased; NAND endurance threshold approaching alert zone.
+46401,6433960674916795,19406105810102861,45.41,75.52,4,3,0,Kioxia,P5510,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+9014,3596582213784888,2363833961404292,45.43,15.35,2,3,6,Western Digital,7400 Pro,1.0A,Repeated unsafe shutdown signatures and power rail instability detected.
+39080,13547043466030881,12635391740666205,67.69,52.13,4,0,1,Micron,PM9A3,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+35450,6388326451919331,3426542986358234,60.63,48.03,0,0,0,Samsung,CD6,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+54916,563798744132447,15095472561441215,40.72,67.87,0,1,2,Samsung,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+69728,2592741240853599,20161698587940085,55.17,100.0,2,2,1,Samsung,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+46569,10228726945018008,10006014895878108,24.51,62.2,3,2,4,Western Digital,SN840,1.0A,Repeated unsafe shutdown signatures and power rail instability detected.
+28761,12526918576199240,1829654877675750,46.11,48.83,2,3,2,Samsung,SN840,2.0C,Controller recovery and firmware exception entries found in SMART logs.
+28565,3376528347042430,12744433801288212,64.53,43.02,1,1,1,Western Digital,PM9A3,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+29373,14678494637079742,8988549709648533,51.5,44.39,2,1,2,Western Digital,7400 Pro,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+57018,13616251926594527,17840150753842458,54.41,80.51,4,5,1,Samsung,SN840,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+22620,13574395303469173,7488897517452679,20.0,26.01,1,3,1,Samsung,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+11854,3644123026493827,19247988615996020,48.29,9.19,7,1,0,Western Digital,CD6,2.1D,Rapid accumulation of media and CRC errors detected in short interval.
+23533,810474746423624,6022861567149999,57.06,47.45,5,1,1,Intel,PM9A3,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+1785,13879041784642374,3467072954279314,58.58,3.46,3,1,1,Western Digital,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+7608,4894192059359602,6743955340254121,64.55,19.87,3,1,0,Western Digital,SN840,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+6485,9903424266014067,770077588516779,50.48,20.34,1,3,4,Samsung,P5510,1.1B,Repeated unsafe shutdown signatures and power rail instability detected.
+54054,12159950205444281,6188848779299562,51.01,73.93,3,0,1,Samsung,SN840,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+50620,2054435549660900,14523267710136912,37.01,75.7,4,2,1,Intel,SN840,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+48834,12493851995595729,3131940962287919,50.55,70.12,1,1,2,Samsung,CD6,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+32439,15016306320459131,2451806671359363,37.86,37.08,4,1,0,Western Digital,P5510,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+50250,11654542702011052,2914211637013200,30.83,70.3,4,1,1,Western Digital,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+11456,7060681530191969,1707981730403737,39.98,21.07,1,2,2,Micron,P5510,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+63063,14027096863749742,19242229789720985,71.1,86.1,2,1,0,Kioxia,P5510,1.0A,"Thermal throttling observed, controller temp remained above policy target."
+35172,8440267165900798,20770644310692626,49.75,47.65,1,2,1,Western Digital,7400 Pro,1.1B,Controller recovery and firmware exception entries found in SMART logs.
+65675,11916845303212433,1026252215729840,55.64,92.43,5,1,2,Micron,7400 Pro,2.1D,"Thermal throttling observed, controller temp remained above policy target."
+10831,13128454089849948,16722059050394799,46.84,32.37,4,2,1,Kioxia,7400 Pro,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+34913,11990147081460698,16217864124284916,31.51,35.2,2,0,2,Micron,SN840,1.1B,Repeated unsafe shutdown signatures and power rail instability detected.
+48803,4607102307018368,21932013522571669,64.23,73.73,2,2,2,Kioxia,7400 Pro,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+34794,1887266726691486,7654458816540059,26.93,47.68,0,1,3,Intel,7400 Pro,2.1D,Rapid accumulation of media and CRC errors detected in short interval.
+31341,3814939792734238,6282626799205777,46.34,39.65,0,1,1,Western Digital,CD6,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+11801,8046993241811691,9968900493574580,52.34,14.64,1,2,0,Samsung,SN840,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+26795,8085420202844949,18844940746927894,55.77,43.62,3,3,1,Kioxia,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+16865,9323144300333973,16029602948548700,44.28,29.89,2,1,1,Western Digital,P5510,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+21245,6322839197091159,10376780659657127,30.94,31.84,2,0,1,Western Digital,7400 Pro,1.1B,Rapid accumulation of media and CRC errors detected in short interval.
+47922,12590688320437544,5381893426602639,43.39,77.2,3,0,0,Intel,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+44193,14610633698054631,15994892276421628,44.01,73.28,2,1,1,Samsung,7400 Pro,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+42582,3949107405564581,18799882043192230,43.72,67.36,4,2,0,Samsung,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+25454,11784898436794805,8800127181022665,64.64,31.99,1,2,0,Kioxia,CD6,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+67186,10848193697015625,14709542637170011,38.44,99.94,3,2,2,Samsung,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+6317,8370401807470480,8805864041842806,56.61,13.02,8,2,1,Micron,SN840,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+24112,3018106681518815,10527898652236384,54.9,27.92,1,4,1,Intel,7400 Pro,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+8436,12724125672806187,11548978538248192,64.53,1.0,3,3,4,Intel,SN840,1.1B,Repeated unsafe shutdown signatures and power rail instability detected.
+23858,15370099317490066,17066416456862069,51.4,17.9,3,1,2,Micron,CD6,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+67340,11549937643073348,21505176638868227,62.49,96.76,0,0,2,Kioxia,SN840,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+25765,14685924226018493,9777166845715836,50.93,39.19,3,1,0,Micron,7400 Pro,2.1D,Rapid accumulation of media and CRC errors detected in short interval.
+63618,15746995868638100,7532245507434835,58.21,81.43,0,2,1,Intel,CD6,1.1B,Wear pattern increased; NAND endurance threshold approaching alert zone.
+34755,5634106686479334,8220254960379664,34.96,58.02,5,2,0,Kioxia,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+49039,10212300399715538,2947291748115247,21.34,71.27,2,1,0,Samsung,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+32127,7583975936733972,6534058354514264,57.53,56.69,2,3,2,Intel,CD6,1.0A,Rapid accumulation of media and CRC errors detected in short interval.
+18757,15786086692317956,1903670197087199,58.17,29.76,6,1,0,Intel,SN840,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+53543,1502737568475584,9414818001417079,58.71,67.96,2,2,1,Samsung,CD6,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+67848,6599173878926999,3683525210304453,46.7,100.0,1,3,1,Intel,SN840,2.1D,Rapid accumulation of media and CRC errors detected in short interval.
+18594,14008873634346724,7622255597945044,70.88,31.92,1,0,1,Kioxia,7400 Pro,2.1D,"Thermal throttling observed, controller temp remained above policy target."
+54556,4546252865803195,17459123331116556,47.48,73.56,3,2,0,Western Digital,7400 Pro,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+18427,12605110024520687,5411916457659815,58.05,14.79,4,1,4,Intel,CD6,2.1D,Repeated unsafe shutdown signatures and power rail instability detected.
+50238,6125765038158531,13462457880282833,60.14,72.57,1,2,1,Micron,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+55272,15679696681162752,19826188860630987,73.62,70.95,1,2,2,Western Digital,PM9A3,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+31565,14136710323106473,12473308256275972,49.2,54.06,5,1,0,Intel,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+51636,4822523081886521,4265049895767534,45.16,70.51,2,2,0,Kioxia,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+19202,12323549430378608,7586166734863065,35.02,41.23,2,1,1,Intel,P5510,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+5731,5391030988244633,12988941819635084,71.63,1.0,1,3,2,Intel,7400 Pro,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+6928,9702592717768130,11146431852437258,58.06,10.98,2,1,3,Western Digital,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+31402,10536375332755886,3271339158419331,58.44,56.3,6,2,1,Samsung,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+63201,13273867354553108,9830625990503136,90.4,83.16,3,1,5,Western Digital,7400 Pro,1.1B,"Thermal throttling observed, controller temp remained above policy target."
+9104,393164552430474,11948381154635644,56.9,11.73,2,4,4,Kioxia,P5510,1.0A,Repeated unsafe shutdown signatures and power rail instability detected.
+32013,3524085942654491,5882785052637680,37.37,42.51,3,1,1,Micron,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+49341,11391261133796083,13474576446446064,50.65,65.02,2,2,0,Samsung,7400 Pro,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+14324,9017244745038658,1545381868475647,41.3,22.42,1,3,3,Samsung,7400 Pro,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+50568,7930690041061887,7406681524374240,48.25,61.88,2,0,1,Western Digital,CD6,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+21555,885248887414272,17694481767441084,48.17,29.91,1,1,2,Intel,CD6,1.0A,Controller recovery and firmware exception entries found in SMART logs.
+56644,5573717583616376,5705747050377604,45.96,85.05,4,1,2,Micron,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+40629,13841873510106552,13314680346367715,36.28,56.32,4,4,2,Samsung,7400 Pro,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+38374,496223606902443,9021833642199443,72.11,46.82,2,2,2,Western Digital,7400 Pro,2.0C,"Thermal throttling observed, controller temp remained above policy target."
+12538,6344186893366265,6963490212850600,56.59,26.15,2,5,3,Samsung,PM9A3,2.1D,Controller recovery and firmware exception entries found in SMART logs.
+32531,15122482306157022,20155064870644771,50.29,52.31,5,2,1,Samsung,7400 Pro,2.0C,Wear pattern increased; NAND endurance threshold approaching alert zone.
+59991,815989991251145,7553071274332277,62.09,77.37,4,0,2,Kioxia,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+1562,11995792605212099,5208396480911431,58.65,1.0,6,1,1,Intel,7400 Pro,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+53144,4123286633680219,20004810341454672,56.31,68.3,7,3,2,Kioxia,SN840,2.0C,Rapid accumulation of media and CRC errors detected in short interval.
+34594,13866008096794452,16411283941876056,61.22,53.78,1,0,0,Micron,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+50418,11937595527391923,15000230101932945,54.61,74.23,1,3,0,Samsung,P5510,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+46498,14171511323392089,1091669655587134,61.04,72.75,2,0,1,Intel,CD6,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+30360,3456364797319394,2888246725825638,62.04,40.76,6,0,2,Western Digital,SN840,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+21744,8501621491588041,14044202523884963,54.95,23.66,1,1,3,Western Digital,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+43986,12468760557309663,4609103537904673,50.36,70.19,4,2,2,Western Digital,CD6,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+9987,3932704488433706,4965584407896640,71.36,9.84,7,1,3,Western Digital,PM9A3,2.1D,"Thermal throttling observed, controller temp remained above policy target."
+40970,3693479391664937,17141489060528749,47.27,60.02,2,2,1,Western Digital,SN840,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."
+6809,436859771694365,6291777024515066,57.7,1.0,1,2,2,Western Digital,7400 Pro,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+45559,15336327673019287,1576777472737848,57.97,60.53,1,1,1,Intel,PM9A3,1.0A,Wear pattern increased; NAND endurance threshold approaching alert zone.
+44086,11360850047113865,803429976922326,45.69,71.06,4,1,1,Kioxia,7400 Pro,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+6094,10169694543454938,9751029363421842,43.31,2.98,2,0,2,Samsung,CD6,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+53072,11904427573674465,13577594451906845,48.75,82.33,7,0,2,Intel,P5510,2.0C,"SMART telemetry nominal, stable IO latency and no critical events."
+29223,8506743473289639,19115737364152881,47.09,23.1,4,1,0,Kioxia,PM9A3,1.0A,"SMART telemetry nominal, stable IO latency and no critical events."
+55124,7619188869804385,2439475081927999,35.5,74.27,2,2,1,Western Digital,P5510,1.1B,"SMART telemetry nominal, stable IO latency and no critical events."
+3104,7193616793494088,4328408832689943,45.18,3.06,1,1,2,Intel,PM9A3,2.1D,"SMART telemetry nominal, stable IO latency and no critical events."

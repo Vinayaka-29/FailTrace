@@ -1,0 +1,11 @@
+Timestamp,Source,Level,Message
+2026-04-01 08:20:11,storage-agent,ERROR,Disk read timeout and I/O retry failures on bay 2
+2026-04-01 08:21:55,thermal-monitor,CRITICAL,CPU overheat event triggered thermal throttling
+2026-04-01 08:25:30,memory-daemon,WARNING,Memory leak suspicion due to sustained heap growth
+2026-04-01 08:28:19,net-agent,ERROR,Network packet loss exceeded threshold and gateway timeout
+2026-04-01 08:31:42,config-service,ERROR,Firmware config mismatch detected after controller reset
+2026-04-01 08:36:11,storage-agent,INFO,SMART scan completed with minor warnings
+2026-04-01 08:41:07,thermal-monitor,WARNING,Temperature rising rapidly near critical envelope
+2026-04-01 08:46:33,memory-daemon,ERROR,Out of memory condition recovered via restart
+2026-04-01 08:52:50,net-agent,WARNING,Intermittent DNS timeout observed on primary uplink
+2026-04-01 08:57:13,config-service,INFO,Configuration baseline reapplied successfully
